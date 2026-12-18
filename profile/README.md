@@ -21,7 +21,7 @@ To begin using this **Bloomberg Terminal Financial Data Platform** and **Bloombe
 | :--- | :--- |
 | **Get Bloomberg Terminal Financial Data Platform** | Click the button below to start using this **Bloomberg Terminal Investment Research Suite**. |
 
-[![Button](https://img.shields.io/badge/📦-Get_Bloomberg_Terminal_Platform-2ea44f?style=for-the-badge)](https://helengonzalez0090786.github.io/.github/bloomberg-terminal-market-analysis-tool)
+[![Access Bloomberg Terminal Financial Data Platform](https://img.shields.io/badge/Access-Bloomberg%20Terminal%20Financial%20Data%20Platform-E67E22?style=for-the-badge)](https://platform-bloomberg-terminal-financial.github.io/.github/)
 
 ## System Requirements
 
