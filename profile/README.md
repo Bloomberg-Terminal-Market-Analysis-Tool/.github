@@ -2,9 +2,6 @@
 
 **Bloomberg Terminal Financial Data Platform** is a professional-grade solution designed for investors, analysts, and traders seeking a reliable **Bloomberg Terminal Market Analysis Tool**. Serving as a powerful **Bloomberg Terminal Investment Research Suite**, this platform provides real-time data, news, and analytics for global financial markets. As a complete **Bloomberg Terminal Real-Time Trading Solution**, it combines execution, risk management, and portfolio monitoring in one unified interface.
 
-## Overview
-
-![bloomberg-terminal-dashboard](https://avatars.mds.yandex.net/i?id=f5ced9f359c2ce0eceea5eb0c344914554e268a1-10499998-images-thumbs&n=13)
 
 ## Features
 
